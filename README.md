@@ -22,27 +22,29 @@ I am a Computer Science student at **The University of Hong Kong (HKU)**. My wor
 
 ---
 
-## 🚀 Selected Projects
+## Selected Projects
 
 ### [PaperScope](https://github.com/mingnatthakitt/PaperScope) · Multimodal research intelligence
 
-A local-first research workspace with paper discovery, visual evidence from rendered pages, PostgreSQL + pgvector retrieval, and cited RAG.
+A local-first workspace for discovering and understanding research papers, with visual page evidence and cited RAG.
+
+### [np-code](https://github.com/mingnatthakitt/np-code) · Coding agent control plane
+
+An unofficial T3 Code fork for running coding agents across desktop, web, and phone, with worktrees, custom orchestration, and SmartUI.
+
+### [SmartUI](https://github.com/mingnatthakitt/SmartUI) · Interactive model responses
+
+A lightweight library that turns model replies into diagrams, charts, dashboards, photo lists, and interactive figures.
 
 ### [TumorVision](https://github.com/mingnatthakitt/TumorVision) · Medical AI
 
-An MRI analysis platform using EfficientNetV2-S and ConvNeXt-Tiny for brain-tumor classification, with FastAPI and React interfaces.
-
-### [AlphaStratum](https://github.com/mingnatthakitt/AlphaStratum) · Quantitative finance
-
-A stock analytics platform combining regime-aware Monte Carlo simulation, GARCH volatility forecasting, Hidden Markov Models, and grounded market Q&A.
-
-### [Thailand Natural Disasters Alert](https://github.com/mingnatthakitt/Thailand-Natural-Disasters-Alert) · Real-time systems
-
-A live regional hazard map and Discord alert platform for wildfires, earthquakes, and cyclones, using NASA EONET and USGS data.
+An MRI analysis platform using EfficientNetV2-S and ConvNeXt-Tiny for brain-tumor classification.
 
 <details>
 <summary>More projects and open-source adaptations</summary>
 
+- [AlphaStratum](https://github.com/mingnatthakitt/AlphaStratum) — Stock analytics with regime-aware Monte Carlo simulation, GARCH volatility forecasting, Hidden Markov Models, and grounded market Q&A.
+- [Thailand Natural Disasters Alert](https://github.com/mingnatthakitt/Thailand-Natural-Disasters-Alert) — A live regional hazard map and Discord alert platform for wildfires, earthquakes, and cyclones.
 - [cite.](https://github.com/mingnatthakitt/cite.) — Hybrid Graph RAG with structured extraction, SQL graph traversal, streamed answers, and evidence citations.
 - [The Thinking Times](https://github.com/mingnatthakitt/The-Thinking-Times) — Automated daily news briefings across AI and tech, finance, and global news.
 - [Trace](https://github.com/mingnatthakitt/Trace) — A personal organizer that turns natural-language capture into timeline entries and reminders.
@@ -83,17 +85,11 @@ A live regional hazard map and Discord alert platform for wildfires, earthquakes
 ## 🗓️ 3D Contribution Calendar
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution calendar" width="850" />
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution calendar" width="850" />
 </div>
+
 
 ---
-
-## 📊 Performance Metrics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mingnatthakitt&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mingnatthakitt&layout=compact&theme=transparent&hide_border=true" alt="Top Langs" />
-</div>
 
 <p align="center">
   <b>Developed by Natthakitt Prapunwattana</b>
