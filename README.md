@@ -1,4 +1,4 @@
-# 🚀 Natthakitt Prapunwattana
+# Natthakitt Prapunwattana
 ### HKU Computer Science | AI, NLP & Computer Vision Engineer
 
 <div align="center">
@@ -13,12 +13,12 @@
 
 ---
 
-## 🧬 Background
+## Background
 
 I am a Computer Science student at **The University of Hong Kong (HKU)**. My work focuses on turning modern AI research into useful, inspectable, production-ready systems across **Medical AI**, **Multimodal AI**, **NLP / Retrieval**, and **Computer Vision**.
 
-- 🔭 **Current Focus**: Multimodal AI, RAG systems, medical AI, and production ML
-- 🎓 **Education**: BEng in Computer Science @ HKU
+- **Current Focus**: Multimodal AI, RAG systems, medical AI, and production ML
+- **Education**: BEng in Computer Science @ HKU
 
 ---
 
@@ -58,7 +58,7 @@ An MRI analysis platform using EfficientNetV2-S and ConvNeXt-Tiny for brain-tumo
 
 </details>
 
-## 💻 Tech Stack & Capability Matrix
+## Tech Stack & Capability Matrix
 
 ### Languages & Frameworks
 
@@ -82,7 +82,7 @@ An MRI analysis platform using EfficientNetV2-S and ConvNeXt-Tiny for brain-tumo
 
 ---
 
-## 🗓️ 3D Contribution Calendar
+## 3D Contribution Calendar
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="850" />
