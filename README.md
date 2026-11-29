@@ -1,5 +1,5 @@
 # Natthakitt Prapunwattana
-### HKU Computer Science | AI, NLP & Computer Vision Engineer
+### Computer Science at HKU | AI Research & Engineering
 
 <div align="center">
   <a href="https://mingnatthakitt.vercel.app/">
@@ -15,10 +15,7 @@
 
 ## Background
 
-I am a Computer Science student at **The University of Hong Kong (HKU)**. My work focuses on turning modern AI research into useful, inspectable, production-ready systems across **Medical AI**, **Multimodal AI**, **NLP / Retrieval**, and **Computer Vision**.
-
-- **Current Focus**: Multimodal AI, RAG systems, medical AI, and production ML
-- **Education**: BEng in Computer Science @ HKU
+I’m pursuing a Bachelor of Engineering in Computer Science at The University of Hong Kong, expected in 2029, and currently work as an AI Research Intern at AGICAFET. My recent interests include efficient AI, LLM inference, machine learning systems, multimodal AI, computer vision, and medical AI. My work spans Thai-language model fine-tuning and evaluation, inference systems, NLP, and research applications.
 
 ---
 
