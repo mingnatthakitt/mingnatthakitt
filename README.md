@@ -85,7 +85,7 @@ An MRI analysis platform using EfficientNetV2-S and ConvNeXt-Tiny for brain-tumo
 ## 🗓️ 3D Contribution Calendar
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution calendar" width="850" />
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="850" />
 </div>
 
 
