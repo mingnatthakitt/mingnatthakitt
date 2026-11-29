@@ -146,6 +146,14 @@ A personal macOS notch companion adapted from the open-source Sapphire project.
 
 ---
 
+## 🗓️ 3D Contribution Calendar
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution calendar" width="850" />
+</div>
+
+---
+
 ## 📊 Performance Metrics
 
 <div align="center">
