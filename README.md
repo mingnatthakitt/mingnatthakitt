@@ -15,7 +15,7 @@
 
 ## Background
 
-I’m pursuing a Bachelor of Engineering in Computer Science at The University of Hong Kong, expected in 2029, and currently work as an AI Research Intern at AGICAFET. My recent interests include efficient AI, LLM inference, machine learning systems, multimodal AI, computer vision, and medical AI. My work spans Thai-language model fine-tuning and evaluation, inference systems, NLP, and research applications.
+I’m a thai student pursuing a Bachelor of Engineering in Computer Science at The University of Hong Kong, expected to graduate in 2029, and currently work as an AI Research Intern at AGICAFET. My recent interests include efficient AI, LLM inference, machine learning systems, multimodal AI, computer vision, and medical AI. My work spans Thai-language model fine-tuning and evaluation, inference systems, NLP, and research applications.
 
 ---
 
