@@ -1,6 +1,9 @@
 name: GitHub-Profile-3D-Contrib
 
 on:
+  push:
+    paths:
+      - ".github/workflows/profile-3d.yml"
   schedule:
     - cron: "0 16 * * *" # Daily at midnight Hong Kong time (UTC+8)
   workflow_dispatch:
